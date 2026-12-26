@@ -305,7 +305,7 @@ SENTRY_DSN="https://&lt;key&gt;@&lt;org&gt;.ingest.sentry.io/&lt;project_id&gt;"
       labelDiv.appendChild(opBadge);
       const tokStr = sp.inTok !== null ? ' [in=' + sp.inTok + ' out=' + (sp.outTok ?? 0) + ']' : '';
       const errStr = sp.orphaned ? ' [ORPHAN]' : (sp.errorType ? ' [' + sp.errorType + ']' : '');
-      labelDiv.appendChild(document.createTextNode(sp.name.replace(/^(invoke_agent|chat|execute_tool)s+/, '') + tokStr + errStr));
+      labelDiv.appendChild(document.createTextNode(sp.name.replace(/^(invoke_agent|chat|execute_tool)\s+/, '') + tokStr + errStr));
 
       const track = document.createElement('div');
       track.className = 'track';
