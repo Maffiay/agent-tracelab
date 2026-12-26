@@ -1,0 +1,35 @@
+{
+  "name": "agent-tracelab",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js v24 benchmark & observability harness reproducing and deterministically fixing 5 silent production AI Agent failure modes with Sentry AI Agent Tracing (gen_ai.*) and OpenTelemetry OTLP.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Maffiay/agent-tracelab.git"
+  },
+  "homepage": "https://maffiay.github.io/agent-tracelab/",
+  "bugs": {
+    "url": "https://github.com/Maffiay/agent-tracelab/issues"
+  },
+  "scripts": {
+    "bench": "node src/bench.mjs",
+    "bench:sentry": "node src/bench.mjs --export-sentry",
+    "inspect": "node src/inspect-traces.mjs",
+    "test": "node --test test/agent-tracelab.test.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "observability",
+    "sentry",
+    "opentelemetry",
+    "otlp",
+    "gen-ai",
+    "reliability",
+    "benchmark",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
